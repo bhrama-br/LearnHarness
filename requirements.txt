@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+faster-whisper
+numpy
+websockets
+sounddevice
+soundfile
+socksio
